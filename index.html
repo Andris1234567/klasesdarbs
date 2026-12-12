@@ -1,0 +1,41 @@
+
+export default function Home() {
+  return (
+    <main>
+      <header>
+        <h2>Mana mājaslapa</h2>
+
+        <nav>
+          <a href="#home">Sākums</a>
+          <a href="#about">Par mani</a>
+          <a href="#contact">Kontakti</a>
+        </nav>
+      </header>
+
+      <section id="home" className="hero">
+        <h1>Laipni lūgti manā mājaslapā!</h1>
+        <p>Izveidota ar Next.js, GitHub un Vercel.</p>
+        <a href="#about" className="button">
+          Uzzināt vairāk
+        </a>
+      </section>
+
+      <section id="about">
+        <h2>Par mani</h2>
+        <p>
+          Mācos programmēšanu un veidoju modernas
+          tīmekļa lietotnes.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Kontakti</h2>
+        <p>Sazinies ar mani!</p>
+      </section>
+
+      <footer>
+        <p>© 2026 Mana mājaslapa</p>
+      </footer>
+    </main>
+  );
+}
