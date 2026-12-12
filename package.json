@@ -1,0 +1,1 @@
+{"name":"klasesdarbs-airport","version":"1.0.0","private":true,"type":"module","engines":{"node":"22.x"},"scripts":{"test":"node --test tests/*.test.mjs","check":"node --check api/airport.mjs && node --check lib/security.mjs && node --check public/script.js"},"dependencies":{"@neondatabase/serverless":"^1.0.0"}}
